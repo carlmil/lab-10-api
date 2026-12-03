@@ -12,6 +12,6 @@ Take a screenshot that shows the integration request and the Lambda function it 
 
 Name the Lambda function from your screenshot. Why did Chalice create this function instead of using `book-analyzer-dev-analyze_new_book` from Lab 07?
 
-**Your answer:**
+**Your answer:** book-analyzer-dev is the Lambda function from my screenshot. Chalice created this function instead of using `book-analyzer-dev-analyze_new_book` from Lab 07 because book-analyzer-dev it is designed for  HTTP requests, while book-analyzer-dev-analyze_new_book was designed for S3 events. 
 
 ...
